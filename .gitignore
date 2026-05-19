@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Secrets / credentials
+.env
+client_secret*.json
+token.json
+*.pem
+*.key
+
+# Generated content
+output/
+*.mp4
+*.mp3
+*.ass
+!src/**/*.ass
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
